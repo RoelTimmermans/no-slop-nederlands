@@ -43,12 +43,12 @@ Vijf herkenbare Nederlandse teksten uit marketing, e-commerce en werk. Steeds ee
 ## 4. Zakelijke e-mail / kennismaking
 
 **Voor (AI-slop):**
-> Ik hoop dat deze e-mail je in goede gezondheid bereikt. Met veel enthousiasme zag ik jouw profiel voorbijkomen en ik geloof sterk dat er waardevolle synergie te behalen valt rondom nieuwe strategische mandaten binnen het digitale landschap.
+> Ik hoop dat deze e-mail je in goede gezondheid bereikt. Met veel enthousiasme zag ik jullie innovatieve platform voorbijkomen en ik geloof sterk dat er waardevolle synergie te behalen valt binnen het huidige digitale landschap.
 
 **Na (No Slop Nederlands):**
-> Ik zag je bericht over de rol voor Head of Digital. De combinatie van e-commerce en eigen tooling bouwen past goed bij wat ik de afgelopen jaren bij EssilorLuxottica, Heineken en PerfecteWijn heb gedaan.
+> Ik zag dat jullie webshop sinds kort ook in België levert. Wij liepen daar vorig jaar tegen dezelfde verzend- en retourvragen aan.
 >
-> Zullen we volgende week even kort bellen of koffie drinken?
+> Zullen we volgende week even een kwartier bellen om ervaringen uit te wisselen?
 
 ---
 
