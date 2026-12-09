@@ -16,7 +16,7 @@ De meeste AI-teksten in het Nederlands bevatten geen spelfouten. De grammatica k
 
 ## Kernprincipe: eerst inhoud, dan pas schrappen
 
-Een verbodslijst vooraf maakt teksten krampachtig. Werk altijd in twee stappen:
+Een lijst met woorden die je niet mag gebruiken maakt teksten vooraf krampachtig. Werk altijd in twee stappen:
 
 1. **Schrijf eerst op basis van echte feiten**: wat was het probleem, wat is er gedaan, wat leverde het op (of waar liep het spaak)?
 2. **Controleer daarna pas op slop**: gebruik de regels hieronder en de referentielijst in `references/woorden-en-cliches.md` als redactiefilter.
