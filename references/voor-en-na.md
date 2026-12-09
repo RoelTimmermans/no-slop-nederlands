@@ -50,6 +50,8 @@ Vijf herkenbare Nederlandse teksten uit marketing, e-commerce en werk. Steeds ee
 >
 > Zullen we volgende week even een kwartier bellen om ervaringen uit te wisselen?
 
+*Eerlijk advies erbij: deze skill haalt AI-slop uit je tekst, niet AI-slop uit je acties. Dergelijke koude outreach: gewoon niet doen.*
+
 ---
 
 ## 5. Interne directie-update
