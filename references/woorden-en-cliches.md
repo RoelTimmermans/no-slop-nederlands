@@ -18,6 +18,7 @@ Gebruik deze lijst als redactiecontrole achteraf, niet als schrijfinstructie voo
 | in silo's denken | langs elkaar heen werken |
 | de menselijke maat | gewoon gezond verstand, oog voor de klant |
 | repetitieve operationele taken | terugkerend handwerk, saaie klusjes |
+| financiële impact | de rekening, wat het kost, wat je overhoudt |
 
 ## 2. Recruiter- & carrièrejargon
 
@@ -39,6 +40,9 @@ Gebruik deze lijst als redactiecontrole achteraf, niet als schrijfinstructie voo
 | *"Geen salespush, maar waarde bieden"* | Lege LinkedIn-wijsheid zonder concreet advies |
 | *"Hoe sturen jullie teams vandaag op X?"* | Gemaakte engagement-bait aan het eind van een post |
 | *"Kortom:"* / *"Al met al:"* | Verplichte samenvatting die niets toevoegt |
+| *"Maar hoe pak je dat aan?"* | Retorische vraag als luie alinea-overgang |
+| *"Bovendien,"* / *"Daarnaast,"* aan elke alinea | Robotische opsomming vermomd als lopende tekst |
+| *"Het echte probleem: ..."* | Gemaakte dubbelepunt-onthulling |
 | Gelikte one-liner als moraal aan het eind | Leest als een copywriter die een les geeft |
 
 ## 4. E-commerce, PDP & e-mailmarketing (o.a. Klaviyo)

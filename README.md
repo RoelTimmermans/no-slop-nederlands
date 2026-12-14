@@ -10,14 +10,18 @@ Gebouwd vanuit de dagelijkse praktijk in Nederlandse e-commerce, B2C marketing, 
 
 ## Waarom deze repo?
 
-Nederlandse AI-teksten bevatten zelden spelfouten, maar iedereen herkent ze binnen twee zinnen:
-- Lange Engelse gedachtestrepen (`—`) op plekken waar geen Nederlander ze zet
-- Retorische trucjes zoals *"Het is niet X, het is Y"*
+Nederlandse AI-teksten bevatten zelden spelfouten. Bij één zin valt het niet eens op, maar over 500 woorden kiest een model steeds te voorspelbaar hetzelfde ritme, dezelfde overgangen en dezelfde opbouw:
+- Lange Engelse gedachtestrepen (`—`) en dubbelepunt-onthullingen (*"Het echte probleem: ..."*)
+- Retorische overgangsvragen (*"Maar hoe pak je dat aan?"*) en *"Bovendien,"* / *"Daarnaast,"* aan elke alinea
+- Contrasttrucjes zoals *"Het is niet X, het is Y"* en vaste sjablonen (haak, 3 punten, samenvatting)
 - Consultant- en recruiterwoorden (*naadloos, synergie, landschap, speelveld, borgen, mandaten*)
 - Letterlijke Engelse vertalingen (*spelveranderaar, diep duiken in, aan het einde van de dag*)
 - Lege e-commerce superlatieven (*"til je X naar een hoger niveau"*, *"perfect voor elke gelegenheid"*)
 
-Deze repo bundelt de concrete redactieregels die ik de afgelopen jaren bij elkaar heb gecorrigeerd in eigen workflows, nieuwsbrieven, webshopteksten en LinkedIn-posts.
+**v1.1 werkt daarom in 3 fases:**
+1. **Vooraf**: vraagt eerst naar één concreet detail dat alleen de schrijver weet (een gesprek, voorval of eigen getal).
+2. **Tijdens het schrijven**: doorbreekt het voorspelbare AI-ritme (ongelijke alinea's, durven weglaten, concreet blijven, stoppen als het gezegd is).
+3. **Achteraf**: haalt de bekende Nederlandse AI-patronen en jargonwoorden eruit.
 
 ---
 

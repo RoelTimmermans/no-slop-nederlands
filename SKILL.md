@@ -1,74 +1,85 @@
 ---
 name: no-slop-nederlands
 description: >-
-  Schrijft en redigeert nuchter, menselijk Nederlands zonder AI-slop, consultant-speak,
-  LinkedIn-broetry of letterlijke Engelse vertalingen. Gebruik deze skill bij Nederlandse
-  marketingteksten, LinkedIn-posts, e-commerce productteksten (PDP), nieuwsbrieven,
+  Schrijft en redigeert nuchter, menselijk Nederlands zonder AI-slop, voorspelbaar AI-ritme,
+  consultant-speak, LinkedIn-broetry of letterlijke Engelse vertalingen. Gebruik deze skill bij
+  Nederlandse marketingteksten, LinkedIn-posts, e-commerce productteksten (PDP), nieuwsbrieven,
   zakelijke e-mails en directie-updates, of wanneer een gebruiker vraagt om AI-taal uit een
   tekst te halen.
 ---
 
-# No Slop Nederlands
+# No Slop Nederlands (v1.1)
 
-Een praktijk-skill om Nederlandse teksten te ontdoen van AI-taal, opgeklopte marketingtermen en letterlijke Engelse vertalingen. Gebouwd vanuit de dagelijkse praktijk in e-commerce, marketing en directiecommunicatie.
+Een praktijk-skill om Nederlandse teksten te ontdoen van AI-taal, voorspelbare modelstructuur, opgeklopte marketingtermen en letterlijke Engelse vertalingen. Gebouwd vanuit de dagelijkse praktijk in e-commerce, marketing en directiecommunicatie.
 
-De meeste AI-teksten in het Nederlands bevatten geen spelfouten. De grammatica klopt, maar na twee zinnen voelt elke lezer dat er een model aan het woord is. Dat zit in voorspelbare zinsconstructies, Engelse leenvertalingen en holle modewoorden die geen enkel echt mens uitspreekt aan een vergadertafel of aan de bar.
+De meeste AI-teksten in het Nederlands bevatten geen spelfouten. Bij een enkele zin valt het niet eens op. Maar over 500 woorden kiest een model steeds net iets te voorspelbaar het volgende woord, dezelfde alinea-opbouw en dezelfde overgangen. Daardoor voelt een tekst toch vlak en synthetisch, zelfs als er geen enkel verboden modewoord in staat.
 
-## Kernprincipe: eerst inhoud, dan pas schrappen
+Werk daarom altijd in **drie vaste fases**: eerst eigen materiaal ophalen, dan schrijven zonder sjabloon, en pas achteraf het redactiefilter eroverheen halen.
 
-Een lijst met woorden die je niet mag gebruiken maakt teksten vooraf krampachtig. Werk altijd in twee stappen:
+---
 
-1. **Schrijf eerst op basis van echte feiten**: wat was het probleem, wat is er gedaan, wat leverde het op (of waar liep het spaak)?
-2. **Controleer daarna pas op slop**: gebruik de regels hieronder en de referentielijst in `references/woorden-en-cliches.md` als redactiefilter.
+## Fase 1: Voor je schrijft (haal op wat alleen de schrijver weet)
 
-Let op: alleen streepjes en modewoorden weghalen redt een lege tekst niet. Als je na het schrappen van open deuren een halve alinea overhoudt, mist er inhoud, geen betere formulering.
+Een AI kent het echte leven van de schrijver niet en vult gaten op met algemeenheden (*"veel ondernemers merken..."*, *"in de praktijk blijkt vaak..."*).
 
-## De 8 vaste redactieregels
+Als de gebruiker een artikel, LinkedIn-post, mail of opiniestuk wil schrijven en nog geen concreet eigen voorval heeft meegegeven, **stel dan eerst één korte vraag** voordat je begint:
+- *"Welk concreet moment, gesprek, eigen cijfer of voorbeeld uit jouw praktijk wil je hierin meenemen?"*
 
-### 1. Geen em-dashes (`—`)
-Nederlands gebruikt geen lange gedachtestrepen op de Engelse manier. Vervang elke `—` door een punt, komma, dubbele punt of haakjes.
+*(Bij puur feitelijke productteksten of korte redigeerklussen waar de bron al compleet is, sla je deze vraag over.)*
 
-### 2. Geen "Het is niet X, het is Y"
-Vermijd kunstmatige contrastzinnen zoals *"Het gaat niet om snelheid, maar om richting"* of *"AI is geen bedreiging, het is een versneller"*. Zeg gewoon wat iets wél is.
+---
 
-### 3. Geen reflexmatige drieslagen
-Modellen geven bijna altijd drie voorbeelden, drie bijvoeglijke naamwoorden of drie bullets. Twee concrete voorbeelden zijn vaak sterker dan drie opgevulde.
+## Fase 2: Tijdens het schrijven (doorbreek de voorspelbare AI-structuur)
 
-### 4. Geen generieke opening en geen belerend slot
-- **Verboden openingen**: *"In de snel veranderende wereld van..."*, *"In een tijd waarin..."*, *"Vandaag de dag..."*, *"Laten we eerlijk zijn:"*. Begin direct bij de kern of een concrete situatie.
-- **Verboden sloten**: *"Kortom,"*, *"Al met al,"*, *"De toekomst behoort aan..."*, of een geforceerde LinkedIn-vraag als *"Hoe sturen jullie teams vandaag op X?"*. Sluit liever feitelijk, relativerend of met een oprechte vraag af.
+### 1. Begin bij iets echts, niet bij een algemeenheid
+Geen *"veel ouders denken"* of *"veel teams worstelen met"*, maar die ene collega die nee zei tegen een extra dag, of dat ene product dat 18% retour kwam. Neem waar het onderwerp het toelaat minstens één concreet detail mee dat niet te googelen is.
 
-### 5. Geen letterlijke Engelse vertalingen (anglicismen-slop)
-AI vertaalt Engelse denkpatronen letterlijk naar krom Nederlands. Vermijd onder andere:
-- *"aan het einde van de dag"* -> uiteindelijk
-- *"diep duiken in"* -> bekijken, uitzoeken
-- *"spelveranderaar"* -> groot verschil (of benoem gewoon wat er verandert)
-- *"op schaal"* -> op grote schaal, voor duizenden producten
-- *"in een notendop"* -> kort gezegd (of schrap het helemaal)
-- *"de lat hoger leggen"* / *"naar een hoger niveau tillen"* -> concreet benoemen wat beter wordt
+### 2. Laat de vorm volgen uit de inhoud, niet uit een sjabloon
+- Geen vaste mal van haak, drie punten en een keurig slot.
+- Alinea's mogen bewust ongelijk zijn: soms één regel, dan acht.
+- Korte en lange zinnen door elkaar zoals het natuurlijk uitkomt, niet als ingestudeerde ritmetruc.
+- Stop zodra het punt gemaakt is.
 
-### 6. Spreektaal boven HR- en consultanttaal
-Schrijf zoals een ervaren vakgenoot praat. Zeg *"saaie klusjes"* in plaats van *"repetitieve operationele taken"*. Zeg *"rollen"* of *"vacatures"* in plaats van *"mandaten"*. Zeg *"zelf testen"* in plaats van *"de lakmoesproef"*.
+### 3. Kies, laat weg en durf iets niet uit te leggen
+- Eén heldere lijn per stuk. Geen verplicht *"aan de ene kant, aan de andere kant"*.
+- Durf tussenstappen weg te laten die voor je lezer vanzelfsprekend zijn. Een mens slaat over wat iedereen al snapt; een model legt alles netjes uit.
+- Gaat het om een mening of opiniestuk? Strijk het niet glad om iedereen tevreden te houden. *(Bij neutrale uitleg of productteksten hoeft een tekst uiteraard niet te schuren.)*
 
-### 7. Geen holle superlatieven in e-commerce en marketing
-In productteksten (PDP's), categoriepagina's en nieuwsbrieven (zoals Klaviyo): schrap *"ontdek de ultieme..."*, *"naadloos geïntegreerd"*, *"een ware sensatie"* en *"perfect voor elke gelegenheid"*. Geef de klant in plaats daarvan feiten waarmee die kan kiezen: materiaal, smaak, pasvorm, verschil met alternatieven en voor wie het wel of juist niet werkt.
+### 4. Wees precies waar een model vaag blijft
+Echte namen, plaatsen, bedragen of metingen met bron werken veel sterker dan vage schattingen. Liever een echt concreet bedrag of echte situatie dan *"soms maar een paar euro"* of *"aanzienlijke groei"*. Maar verzin nooit cijfers: geen bron of eigen meting betekent geen getal.
 
-### 8. Elk cijfer is echt en herleidbaar
-Verzin nooit schijnnauwkeurige getallen (*"3,7 keer sneller"*, *"87% van de marketeers"*, *"onderzoek toont aan"*). Als je geen bron of eigen meting hebt, noem je geen percentage.
+---
+
+## Fase 3: Redactiefilter achteraf (de vaste AI-tells eruit)
+
+Schrijf eerst op inhoud en loop daarna pas deze redactieregels en `references/woorden-en-cliches.md` langs. Een lijst met woorden die je niet mag gebruiken maakt teksten vooraf krampachtig, maar werkt uitstekend als eindcontrole.
+
+1. **Geen em-dashes (`—`)**: Nederlands gebruikt geen lange Engelse gedachtestrepen. Vervang elke `—` door een punt, komma, dubbele punt of haakjes.
+2. **Geen "Het is niet X, het is Y"**: Schrap contrastzinnen als *"Het gaat niet om snelheid, maar om richting"*. Zeg direct wat iets wél is.
+3. **Geen reflexmatige drieslagen**: Twee concrete voorbeelden zijn vaak sterker dan drie opgevulde.
+4. **Geen generieke opening en geen belerend slot**: Geen *"In de snel veranderende wereld van..."*, geen *"Kortom,"* of *"Al met al,"* en geen gemaakte LinkedIn-slotvraag als *"Hoe sturen jullie teams vandaag op X?"*.
+5. **Geen retorische overgangsvragen, standaard verbindingswoorden of dubbelepunt-onthullingen**:
+   - Geen *"Maar hoe pak je dat aan?"* of *"Wat betekent dit in de praktijk?"* als opvul-overgang.
+   - Begin niet elke alinea met *"Bovendien,"*, *"Daarnaast,"*, *"Tevens,"* of *"Verder,"*.
+   - Schrap de gemaakte dubbelepunt-onthulling (*"Het echte probleem: niemand klikt."*, *"De oplossing: simpeler bouwen."*).
+6. **Geen letterlijke Engelse vertalingen**: Weg met *"aan het einde van de dag"*, *"diep duiken in"*, *"spelveranderaar"*, *"op schaal"* en *"in een notendop"*.
+7. **Gewone spreektaal boven nette consultant- of HR-taal**: Kies *"rekening"* boven *"financiële impact"*, *"saaie klusjes"* boven *"repetitieve operationele taken"*, *"rollen"* boven *"mandaten"*, *"zelf testen"* boven *"de lakmoesproef"*.
+8. **Geen holle superlatieven in e-commerce en marketing**: Schrap *"til je X naar een hoger niveau"*, *"ontdek de ultieme..."* en *"perfect voor elke gelegenheid"*. Geef feiten waarmee een klant echt kan kiezen.
+
+---
 
 ## Referenties in deze skill
 
-- Zie `references/woorden-en-cliches.md` voor de volledige lijst verboden woorden en betere Nederlandse alternatieven per domein (marketing, e-commerce, LinkedIn, recruitment).
-- Zie `references/voor-en-na.md` voor concrete voor/na-voorbeelden uit de praktijk.
+- Zie `references/woorden-en-cliches.md` voor de woordenlijst met verboden AI- en jargontermen plus normale Nederlandse alternatieven.
+- Zie `references/voor-en-na.md` voor vijf concrete voor/na-voorbeelden uit de praktijk.
 
-## Controle voor verzenden
+## Laatste check voor verzenden
 
-Loop deze 5 vragen na voordat de tekst naar buiten gaat:
-1. Staat er nog ergens een em-dash (`—`)? Weg ermee.
-2. Staan er woorden in uit `references/woorden-en-cliches.md`? Vervang door normaal Nederlands.
-3. Zou ik deze zin hardop uitspreken tegen een collega? Zo niet: herschrijven.
-4. Heeft elke alinea een concreet feit, voorbeeld of keuze? Schrap lege brugzinnen.
-5. Klopt de toon bij het kanaal (korte alinea's op LinkedIn, scannable feiten in e-commerce, direct in e-mail)?
+1. Bevat de tekst (waar passend) minstens één concreet detail of eigen observatie?
+2. Zijn de alinea's en zinslengtes natuurlijk en ongelijk in plaats van één voorspelbare cadans?
+3. Staan er nog em-dashes, retorische overgangsvragen, *"Bovendien/Daarnaast"*-openers of dubbelepunt-onthullingen in?
+4. Zou je elke zin hardop uitspreken tegen een collega? Zo niet: herschrijven.
+5. Stopt de tekst zodra het punt gemaakt is, zonder verplichte samenvatting?
 
 ---
 
